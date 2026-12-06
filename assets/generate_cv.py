@@ -244,7 +244,7 @@ context('Developed and executed sales and marketing strategies driving revenue g
 
 # -- Additional --
 section('ADDITIONAL')
-story.append(Paragraph('<b>Professional Accreditations:</b> MCIM - MCIPR - PIoAI (Professional Accreditation, The Institute of AI, Dec 2026 - Dec 2029)', styles['CVSmall']))
+story.append(Paragraph('<b>Professional Accreditations:</b> MCIM - MCIPR - PIoAI (The Institute of AI, Dec 2026 - Dec 2029)', styles['CVSmall']))
 story.append(Paragraph(
     '<b>Personal Interests:</b> Road Cycling - Gravel - 5th in age group, UCI Gravel Cymru 2026 - 9th (40-44), UK Gravel National Championships 2026 - XC MTB - Travel - Adventure Sports - Sustainability - Technology - AI',
     styles['CVSmall']
