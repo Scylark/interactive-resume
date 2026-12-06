@@ -2082,7 +2082,7 @@ const RESUME_DATA = {
             content: `
                 <div class="ai-work-card">
                     <h2>AI Work</h2>
-                    <p class="ai-intro">Tech evangelist and early adopter with 2+ years of hands-on AI experience, from embedding AI/ML across marketing, product and decision-making in established businesses to running an autonomous, AI-operated business end-to-end as a solo operator.</p>
+                    <p class="ai-intro">Tech evangelist and early adopter with 2+ years of hands-on AI experience, from embedding AI/ML across marketing, product and decision-making in established businesses to running an autonomous, AI-operated business end-to-end as a solo operator. Accredited by The Institute of AI at Professional level (<a href="https://theinstituteofai.co.uk/verify/p/8f5fa334-0930-467c-8c8c-c5c49c88a3d6-501d3f9a-3ada-4342-bf4a-536d020856bf" target="_blank" rel="noopener" style="color:#2563eb;">PIoAI</a>) in December 2026.</p>
                     <div class="ai-grid">
                         <div class="ai-item">
                             <div class="ai-item-icon">A</div>
@@ -2154,6 +2154,13 @@ const RESUME_DATA = {
                             <div class="edu-detail">
                                 <h4>Member of the Chartered Institute of Public Relations</h4>
                                 <p>Professional PR Accreditation</p>
+                            </div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-badge">PIoAI</div>
+                            <div class="edu-detail">
+                                <h4>Professional Accreditation, The Institute of AI</h4>
+                                <p>Accredited Member at Professional level · Dec 2026 – Dec 2029 · <a href="https://theinstituteofai.co.uk/verify/p/8f5fa334-0930-467c-8c8c-c5c49c88a3d6-501d3f9a-3ada-4342-bf4a-536d020856bf" target="_blank" rel="noopener" style="color:#2563eb;">Verify</a></p>
                             </div>
                         </div>
                         <div class="edu-item">
